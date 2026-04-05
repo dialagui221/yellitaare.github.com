@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YELLITAARE Thidé</title>
+
+  <style>
+    :root{
+      --green-900:#0f5132;
+      --green-700:#146c43;
+      --green-500:#198754;
+      --green-100:#d1e7dd;
+      --green-50:#ecfdf5;
+      --stone-100:#f5f5f5;
+      --text:#1f2937;
+    }
+
+    body{font-family:Arial, sans-serif;margin:0;color:var(--text);background:#fff}
+    header{background:var(--green-900);color:#fff;padding:15px}
+    nav a{color:#fff;margin-right:15px;text-decoration:none;font-weight:bold}
+
+    .container{max-width:1100px;margin:auto;padding:20px}
+    h1,h2,h3{margin:0}
+
+    .btn{display:inline-block;padding:10px 15px;border-radius:6px;text-decoration:none}
+    .btn-primary{background:var(--green-500);color:#fff}
+
+    .card{background:#fff;border-radius:10px;padding:20px;margin-top:20px;box-shadow:0 2px 6px rgba(0,0,0,0.1)}
+
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+
+    .summary-box{background:#f8f9fa;padding:15px;border-radius:6px;margin-top:10px}
+    .value{font-size:18px;font-weight:bold}
+
+    footer{background:var(--green-900);color:#fff;text-align:center;padding:20px;margin-top:40px}
+
+    @media(max-width:768px){.grid-2{grid-template-columns:1fr}}
+  </style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <a href="#">Accueil</a>
+    <a href="#projet">Projet</a>
+    <a href="#transparence">Transparence</a>
+    <a href="#documents">Documents</a>
+  </nav>
+</header>
+
+<div class="container">
+
+  <h1>YELLITAARE Thidé</h1>
+  <p>Organisation communautaire inclusive dédiée à l’unité, au développement et à la transparence.</p>
+
+  <!-- Projet -->
+  <section id="projet">
+    <div class="card">
+      <h2>Projet Baaba Maal & Daande Lenol</h2>
+      <p>Un projet structurant ayant permis de renforcer la cohésion communautaire, valoriser la culture et mobiliser les ressources locales.</p>
+      <p><i>« Quand une communauté se rassemble autour d'un rêve commun, elle écrit son histoire et bâtit son avenir »</i></p>
+    </div>
+  </section>
+
+  <!-- Transparence -->
+  <section id="transparence">
+    <div class="card">
+      <h2>Transparence financière</h2>
+
+      <div class="summary-box">
+        <div>Recettes</div>
+        <div class="value">26 420 190 MRO</div>
+      </div>
+
+      <div class="summary-box">
+        <div>Dépenses</div>
+        <div class="value">12 775 270 MRO</div>
+      </div>
+
+      <div class="summary-box" style="background:var(--green-50)">
+        <div>Excédent</div>
+        <div class="value">13 644 920 MRO</div>
+      </div>
+
+      <a class="btn btn-primary" href="assets/docs/Rapport_Financier_Baaba_Maal_Thide_2025.pdf" target="_blank">Voir rapport financier</a>
+    </div>
+  </section>
+
+  <!-- Documents -->
+  <section id="documents">
+    <div class="card">
+      <h2>Documents officiels</h2>
+
+      <p>
+        <a class="btn btn-primary" href="assets/docs/Rapport_Financier_Baaba_Maal_Thide_2025.pdf" target="_blank">
+          Rapport financier
+        </a>
+      </p>
+
+      <p>
+        <a class="btn btn-primary" href="assets/docs/Rapport_Narratif_Baaba_Maal_Thide_2025.pdf" target="_blank">
+          Rapport narratif
+        </a>
+      </p>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  © 2026 YELLITAARE Thidé - Tous droits réservés
+</footer>
+
+</body>
+</html>
